@@ -516,7 +516,7 @@ export const en: Translations = {
     updated: 'Updated 05 Mar 2025',
     tosslingUpdated: 'Updated 12 Oct 2026',
     privacyUpdated: 'Updated 12 Oct 2026',
-    authmeisterUpdated: 'Updated 14 Nov 2026',
+    authmeisterUpdated: 'Updated 29 Nov 2026',
     sightraUpdated: 'Updated 13 Oct 2026',
     kcalmUpdated: 'Updated 19 Oct 2026',
 
@@ -585,6 +585,8 @@ export const en: Translations = {
         { type: 'h2', text: 'The developer’s server' },
         { type: 'ul', items: [
           'At launch the app downloads the list of services and their setup guides from api.monoroh.com. Each request carries the app version, the OS version and the device maker and model. Like any web server, it also sees your IP address. Codes, passwords and account names are never sent.',
+          'The app also sends an installation ID. On Android it is ANDROID_ID, on iPhone, iPad and Mac a random ID kept in the Keychain. The server stores only a hash of it with the dates of the first and last launch and the number of launches, so the developer can tell a new installation from one that launched before.',
+          'To show the developer the approximate city and the network type (for example, a VPN or a mobile network) of a launch, the server looks the IP address up at ipapi.is. The answer is cached in the server memory for a day and is not saved to the database.',
           'To check whether a saved password has leaked, the app sends the first 5 characters of its SHA-1 hash. The server returns all leaked hashes that start with them, and the match is checked on the device. The password and its full hash never leave the device.',
         ] },
         { type: 'h2', text: 'Firebase' },
@@ -1165,7 +1167,7 @@ export const ru: Translations = {
     updated: 'Обновлено 05.03.2025',
     tosslingUpdated: 'Обновлено 12.10.2026',
     privacyUpdated: 'Обновлено 12.10.2026',
-    authmeisterUpdated: 'Обновлено 14.11.2026',
+    authmeisterUpdated: 'Обновлено 29.11.2026',
     sightraUpdated: 'Обновлено 13.10.2026',
     kcalmUpdated: 'Обновлено 19.10.2026',
 
@@ -1234,6 +1236,8 @@ export const ru: Translations = {
         { type: 'h2', text: 'Сервер разработчика' },
         { type: 'ul', items: [
           'При запуске приложение загружает с api.monoroh.com список сервисов и инструкции к ним. В каждом запросе есть версия приложения, версия системы, производитель и модель устройства. Как любой веб-сервер, он видит и IP-адрес. Коды, пароли и названия аккаунтов туда не отправляются.',
+          'Еще приложение отправляет ID установки. На Android это ANDROID_ID, на iPhone, iPad и Mac случайный ID, который хранится в Keychain. Сервер хранит только хэш этого ID вместе с датами первого и последнего запуска и числом запусков, чтобы разработчик отличал новую установку от той, что уже запускалась.',
+          'Чтобы показать разработчику примерный город и тип сети запуска (например, VPN или мобильная сеть), сервер проверяет IP-адрес через ipapi.is. Ответ хранится в памяти сервера сутки, в базу он не записывается.',
           'Чтобы проверить, не утек ли сохраненный пароль, приложение отправляет первые 5 символов его хэша SHA-1. Сервер возвращает все утекшие хэши с таким началом, а совпадение ищется на устройстве. Сам пароль и полный хэш устройство не покидают.',
         ] },
         { type: 'h2', text: 'Firebase' },

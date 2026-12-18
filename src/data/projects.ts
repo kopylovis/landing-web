@@ -29,7 +29,7 @@ export const projects: AppData[] = [
       page: '/tossling',
       github: 'https://github.com/Tossling/tossling-desktop',
       githubOrg: 'https://github.com/Tossling',
-      githubMobile: 'https://github.com/Tossling/tossling-mobile',
+      githubMobile: 'https://github.com/Tossling/tossling-mobile-releases',
       githubServer: 'https://github.com/Tossling/tossling-server',
       macDownload: macDmg,
       windowsDownload: windowsFeed.url,
